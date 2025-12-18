@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="579.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ListView fx:id="uciteleListView" prefHeight="200.0" prefWidth="200.0">
+      </ListView>
+      <VBox prefHeight="400.0" prefWidth="381.0">
+         <children>
+            <HBox prefHeight="66.0" prefWidth="380.0">
+               <children>
+                  <Label prefHeight="66.0" prefWidth="119.0" text="Jméno: ">
+                     <padding>
+                        <Insets left="30.0" />
+                     </padding></Label>
+                  <Label fx:id="jmeno" prefHeight="17.0" prefWidth="81.0">
+                     <HBox.margin>
+                        <Insets top="30.0" />
+                     </HBox.margin>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox prefHeight="58.0" prefWidth="380.0">
+               <children>
+                  <Label prefHeight="58.0" prefWidth="173.0" text="Vyučovaný předmět: ">
+                     <padding>
+                        <Insets left="30.0" />
+                     </padding></Label>
+               </children>
+            </HBox>
+            <HBox prefHeight="81.0" prefWidth="380.0">
+               <children>
+                  <Label prefHeight="81.0" prefWidth="137.0" text="Hodnocení: ">
+                     <padding>
+                        <Insets left="30.0" />
+                     </padding></Label>
+               </children>
+            </HBox>
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Label prefHeight="79.0" prefWidth="157.0" text="Upravené hodnocení: ">
+                     <padding>
+                        <Insets left="30.0" />
+                     </padding></Label>
+                  <TextField prefHeight="42.0" prefWidth="149.0">
+                     <HBox.margin>
+                        <Insets top="20.0" />
+                     </HBox.margin>
+                  </TextField>
+               </children>
+            </HBox>
+            <Button mnemonicParsing="false" text="Upravit">
+               <VBox.margin>
+                  <Insets left="30.0" />
+               </VBox.margin>
+            </Button>
+         </children>
+      </VBox>
+   </children>
+</HBox>
